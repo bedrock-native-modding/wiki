@@ -43,9 +43,9 @@ export default defineConfig({
           text: 'Reverse Engineering',
           collapsed: true,
           items: [
-              {text: 'Introduction', link:'/reverse-engineering/introduction'},
-              {text: 'Using IDA', link: '/reverse-engineering/using-ida'},
-              {text: 'Microsoft STL', link: '/reverse-engineering/microsoft-stl'}
+              { text: 'Introduction', link: /reverse-engineering/introduction' },
+              { text: 'Using IDA', link: '/reverse-engineering/using-ida' },
+              { text: 'Microsoft STL', link: '/reverse-engineering/microsoft-stl' }
           ]
       },
       {
@@ -60,12 +60,13 @@ export default defineConfig({
         text: 'Entities',
         collapsed: true,
         items: [
-            {text: 'EnTT', link:'/entities/entt'},
+            { text: 'EnTT', link: '/entities/entt' }
         ]
       }
     ],
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/bedrock-native-modding/wiki' }
+      { icon: 'github', link: 'https://github.com/bedrock-native-modding/wiki' },
+      { icon: 'discord', link: 'https://discord.gg/eJXZbQkwnz' }
     ],
     search: {
       provider: 'local'
