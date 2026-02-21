@@ -43,7 +43,7 @@ export default defineConfig({
           text: 'Reverse Engineering',
           collapsed: true,
           items: [
-              { text: 'Introduction', link: /reverse-engineering/introduction' },
+              { text: 'Introduction', link: '/reverse-engineering/introduction' },
               { text: 'Using IDA', link: '/reverse-engineering/using-ida' },
               { text: 'Microsoft STL', link: '/reverse-engineering/microsoft-stl' }
           ]
