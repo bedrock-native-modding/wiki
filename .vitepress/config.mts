@@ -66,7 +66,7 @@ export default defineConfig({
     ],
     socialLinks: [
       { icon: 'github', link: 'https://github.com/bedrock-native-modding/wiki' },
-      { icon: 'discord', link: 'https://discord.gg/eJXZbQkwnz' }
+      { icon: 'discord', link: 'https://discord.gg/yTGGzeMHQ8' }
     ],
     search: {
       provider: 'local'
