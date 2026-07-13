@@ -503,11 +503,11 @@ Now if we obtain an instance of an `Actor`, such as the client's local player, a
 void onLevelTick() {
     EntityContext& entity = clientInstance->getLocalPlayer().getEntity();
     
-    if (player.hasComponent<OnGroundFlagComponent>()) {
+    if (entity.hasComponent<OnGroundFlagComponent>()) {
         logToChat("Player is on the ground");
     }
 
-    if (auto* svc = player.tryGetComponent<StateVectorComponent>(); svc) {
+    if (auto* svc = entity.tryGetComponent<StateVectorComponent>(); svc) {
         logToChat("Player is at {}", svc->pos);
     }
 }
@@ -517,11 +517,11 @@ void onLevelTick() {
 void onLevelTick() {
     EntityContext& entity = clientInstance->getLocalPlayer().getEntity();
     
-    if (player.hasComponent<FlagComponent<OnGroundFlag>>()) {
+    if (entity.hasComponent<FlagComponent<OnGroundFlag>>()) {
         logToChat("Player is on the ground");
     }
 
-    if (auto* svc = player.tryGetComponent<StateVectorComponent>(); svc) {
+    if (auto* svc = entity.tryGetComponent<StateVectorComponent>(); svc) {
         logToChat("Player is at {}", svc->pos);
     }
 }
