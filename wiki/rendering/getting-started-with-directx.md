@@ -30,7 +30,7 @@ this article is based on, and usage in future versions may be subject to change.
 :::
 
 In addition to kiero, you will need a hooking library. kiero offers an opt-in hooking API that can be integrated with
-either `MinHook` or `SafetyHook`, but it must be configured with additional options for your specific setup.
+either `SafetyHook` or `MinHook`, but it must be configured with additional options for your specific setup.
 Currently, 3 targets are provided:
 
 | Hook Library | CMake Target              | `kiero::getMethod` | `kiero::bind` |
